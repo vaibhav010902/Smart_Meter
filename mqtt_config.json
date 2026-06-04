@@ -1,0 +1,9 @@
+{
+  "broker": "k948ab17.ala.asia-southeast1.emqxsl..com",
+  "port": 8883,
+  "username": "Avery",
+  "password": "Avery@12345",
+  "ca_cert": "C:/Users/agraw/Downloads/emqx-ca.crt",
+  "publish_topic": "avery/data",
+  "subscribe_topic": "avery/pub"
+}
